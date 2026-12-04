@@ -1,170 +1,185 @@
-# **Everything Deduper v1.5**  
-A fast, safe, and intuitive Windows tool for auditing and deduplicating files across any folder structure.  
-Everything Deduper uses a clean three‑stage workflow — **Audit → Review → Dedupe** — with strong safety guarantees, deterministic behaviour, and full manual control.
+# **Everything Deduper v1.6**
 
----
+A fast, safe and intuitive Windows utility for auditing and deduplicating files across one or more folder structures.
 
-## Screenshots
+Everything Deduper uses a clear **Audit → Review → Dedupe** workflow that prioritises safety, transparency and user control. Designed for large collections of documents, images, music, archives and mixed file types, it helps identify duplicate files without risking your originals. It can audit multiple source folders while selectively excluding specific folders from scanning if required.
 
-### Audit Tab
-
-![Audit Tab](Audit.jpg)
-
-### Summary Tab
-
-![Summary Tab](Summary.jpg)
-
-### Keeper Rules Tab
-
-![Keeper Rules Tab](KeeperRules.jpg)
-
-### Dedupe Tab
-
-![Dedupe Tab](Dedupe.jpg)
-
-### About Tab
-
-![About Tab](About.jpg)
+\---
 
 ## ✨ Features at a Glance
 
 ### 🔍 Audit Engine
-- Recursive folder scanning  
-- Raw TSV + human‑readable summaries  
-- Deterministic, timestamped output  
-- Graceful handling of unreadable files  
-- “Open latest audit file” shortcut  
+
+* Multi-folder auditing
+* Recursive folder scanning
+* Optional Folder Exclusions
+* Raw TSV audit output
+* Human-readable audit reports
+* Deterministic, timestamped output
+* Graceful handling of unreadable files
+* Open latest audit shortcut
+* Audit reports record excluded folders used during scanning
 
 ### 🧩 Dedupe Engine
-- Multi‑stage hashing (size → quick → full)  
-- Accurate duplicate detection  
-- **Copy‑only** dedupe (never deletes originals)  
-- Dry Run mode  
-- STOP button for safe interruption  
-- Fully threaded (no UI freezing)  
+
+* Multi-stage hashing (size → quick hash → full hash)
+* Accurate duplicate detection
+* Copy-only dedupe workflow
+* Dry Run mode
+* Safe STOP functionality
+* Fully threaded operations
+* Detailed logging and reporting
 
 ### 🎛️ Dedupe Modes
 
 #### Manual Mode
-- Preview duplicates before processing
-- Automatically pre-selects keepers based on configured Keeper Rules
-- Select one or more files to keep
-- Ideal for RAW+JPEG, edited/original, or variant sets
-- Full preview support for PDFs, images, text files and Office documents
-- Every decision is recorded in the log
+
+* Review duplicate groups before processing
+* Automatically pre-selects keepers using configured Keeper Rules
+* Select one or more files to keep
+* Ideal for RAW+JPEG, edited/original or variant file collections
+* Preview support for PDFs, images, text files and Office documents
+* Every decision recorded in the log
 
 #### ⚡ Auto-Mode
-- One-click automatic dedupe
-- Automatically honours configured Keeper Rules
-- Falls back to "first copy found" when no priority folders match
-- Fully logged
-- Supports Dry Run mode
-- Can be stopped safely at any time
 
-### 📁 Unified Picker System
-- Consistent folder/file selection  
-- Callback‑based  
-- Thread‑safe  
-- Predictable behaviour  
+* One-click automated dedupe
+* Automatically honours configured Keeper Rules
+* Falls back to standard keeper selection when no rule matches
+* Fully logged
+* Supports Dry Run mode
+* Safe interruption at any time
 
-### 📝 Logging
-- Raw audit logs  
-- Human‑readable summaries  
-- Dedupe logs + summaries  
-- Skipped files log  
-- Deterministic naming  
-- Audit Summary displayed and saved  
+### 📑 Keeper Rules
+
+* Dedicated Keeper Rules tab
+* Ordered priority list
+* Supports Manual and Auto-Mode
+* Consistent keeper selection across audits
+* User-controlled rule management
+
+### 📝 Logging \& Reporting
+
+* Raw audit logs
+* Human-readable audit reports
+* Dedupe logs and summaries
+* Skipped-file reports
+* Audit Summary display and export
+* Deterministic file naming
+* Excluded-folder reporting in audit headers
 
 ### 🛡️ Safety
-- Confirmation before destructive actions  
-- **Copy‑only dedupe** (no silent deletes, no overwrites)  
-- Skip unreadable files  
-- Cleanup/reset confirmation  
-- Predictable, transparent behaviour  
 
-### ⚙️ Settings & Persistence
-- UI fields restore correctly (if present)  
-- One-click backup of all program-generated files
-- One-click reset - removes all generated files and summaries  
+* Copy-only dedupe workflow
+* No silent deletes
+* No overwrites
+* Destination-folder warning when the dedupe destination is located inside a source folder
+* Confirmation before potentially destructive actions
+* Skip unreadable files
+* Cleanup/reset confirmation
+* Predictable and transparent behaviour
 
----
+### ⚙️ Settings \& Persistence
+
+* Source folders restore automatically
+* Excluded Folders restore automatically
+* Audit and dedupe paths restore automatically
+* Keeper Rules persist between sessions
+* One-click backup of generated files
+* One-click reset of generated files and settings
+
+\---
 
 ## 📦 Installation
 
-Everything Deduper is a single portable executable.
+Everything Deduper is distributed as a single portable executable.
 
-1. Download the latest **EverythingDeduper.exe** from the Releases page  
-2. Place it anywhere  
-3. Run it — all generated files stay in the same directory  
+1. Download **EverythingDeduper.exe** from the Releases page
+2. Place it anywhere
+3. Run it
 
-No installer.  
-No dependencies.  
-No registry changes.
+All generated files remain in the application folder.
 
-Optional ZIP download includes documentation.
+* No installer
+* No dependencies
+* No registry changes
 
----
+An optional ZIP package includes documentation.
+
+\---
 
 ## 🚀 Usage
 
-### **1. Audit**
-1. Open the **Audit** tab  
-2. Select a folder  
-3. Click **Start Audit**  
-4. Review the summary or open the raw audit file  
+### 1\. Audit
 
-### **2. Review**
-- Inspect duplicate groups  
-- Open logs  
-- Confirm what will be deduped  
+1. Open the **Audit** tab
+2. Add one or more source folders
+3. Click **Start Audit**
+4. Review the Audit Summary or open the audit report
 
-### **3. Dedupe**
-1. Open the **Deduper** tab  
-2. Select the audit file  
-3. Select a destination folder  
-4. Choose **Manual** or **Auto‑mode**  
+### 2\. Review
+
+* Inspect duplicate groups
+* Review logs and summaries
+* Confirm proposed actions
+
+### 3\. Dedupe
+
+1. Open the **Deduper** tab
+2. Select an audit file
+3. Choose a destination folder
+4. Select **Manual Mode** or **Auto-Mode**
 5. Click **Start Dedupe**
 
-Manual mode supports multi‑keeper.  
-Auto‑mode keeps the first file only.
+Manual Mode supports multiple keepers.
 
----
+Auto-Mode applies Keeper Rules automatically before falling back to standard selection logic.
+
+\---
 
 ## 🧹 Cleanup
 
 The **Cleanup** button removes all files created by Everything Deduper:
 
-- Audit logs  
-- Dedupe logs  
-- Skipped files  
-- Hash cache  
-- Settings file  
+* Audit logs
+* Dedupe logs
+* Audit summaries
+* Skipped-file reports
+* Hash cache
+* Settings file
 
-(A fresh settings file is created on next launch.)
+A fresh settings file will be created automatically on the next launch.
 
----
+\---
 
-## 🧪 Stability & Performance
+## 🧪 Stability \& Performance
 
-- Fully threaded operations  
-- Deterministic behaviour  
-- Predictable log output  
-- Clean shutdown  
-- No leftover state between sessions  
+* Fully threaded operations
+* Deterministic behaviour
+* Predictable log output
+* Clean shutdown
+* Consistent settings persistence
+* Responsive user interface during long operations
 
----
+\---
 
 ## 💛 Donationware
 
-Everything Deduper is released as **Donationware**. Suggested donation: **£5**.  
-You may use it freely for personal and professional work.  
-If you find it useful, consider supporting development — it helps keep the project alive.
+Everything Deduper is released as **Donationware**.
 
-`https://PayPal.Me/carlrwaring`
+Suggested donation: **£5**
 
----
+You may use the software freely for personal or professional work.
 
-## 🤝 Contributing
+If you find it useful and would like to support future development:
 
-Bug reports, suggestions, and feature requests are welcome.  
-Please open an issue on the GitHub repository.
+https://PayPal.Me/carlrwaring
+
+\---
+
+## 🤝 Feedback
+
+Bug reports, suggestions and feature requests are always welcome.
+
+Everything Deduper is developed as a hobby project and continues to evolve through real-world use and community feedback.
+
