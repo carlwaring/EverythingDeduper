@@ -112,3 +112,14 @@
 - One-click backup of generated files
 - One-click reset of generated files and settings
 
+💛 Donationware
+**Everything Deduper is released as Donationware.
+Suggested donation: £5
+You may use the software freely for personal or professional work.
+If you find it useful and would like to support future development:
+https://PayPal.Me/carlrwaring
+If you cannot use PayPal, please contact me at: everythingdeduper@outlook.com
+
+🤝 Feedback
+Bug reports, suggestions and feature requests are always welcome.
+Everything Deduper is developed as a hobby project and continues to evolve through real-world use and community feedback.
