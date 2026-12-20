@@ -22,6 +22,15 @@
 - Full-path tooltips for long folder names
 - Exclusions persist between sessions
 
+🗂️Folder Picker Search (New)
+- Select a starting folder in the picker, enter part of a folder name, then choose Search.
+- Search includes the selected folder's subfolders, not the entire drive unless the drive root is selected.
+- Matching folders appear in a separate results list with their full paths, making similarly named folders easier to distinguish.
+- Double-click a result to choose a single folder.
+- When adding audit source folders or excluded folders, use Ctrl+click or Shift+click to select multiple results, or Ctrl+A to select all results. Then click Select Matching Folder(s) to add them together.
+- Duplicate entries already in the source or exclusion list are not added again.
+- The dedupe destination and audit-file pickers remain single-selection.
+
 ![Summary Tab](summary.jpg)
 
 ### 📝 Logging & Reporting
