@@ -22,7 +22,7 @@
 - Full-path tooltips for long folder names
 - Exclusions persist between sessions
 
-🗂️Folder Picker Search (New)
+### 🗂️Folder Picker Search (New)
 - Select a starting folder in the picker, enter part of a folder name, then choose Search.
 - Search includes the selected folder's subfolders, not the entire drive unless the drive root is selected.
 - Matching folders appear in a separate results list with their full paths, making similarly named folders easier to distinguish.
